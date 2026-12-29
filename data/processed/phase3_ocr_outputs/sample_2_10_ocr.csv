@@ -1,0 +1,76 @@
+line_no,text,confidence,is_low_conf
+1,L0 G 0,0.471,False
+2,231 Valley Farms Street,0.7791,False
+3,Santa Monica,0.9997,False
+4,CA 90403,0.803,False
+5,STATEMENT OF ACCOUNT,0.8761,False
+6,HERE,0.5552,False
+7,example@email.com,0.7967,False
+8,Account Number:,0.9995,False
+9,111-234-567-890,0.9052,False
+10,Statement Date:,0.6589,False
+11,MMDDIYYYY,0.9467,False
+12,MMDDIYYYY to,0.9529,False
+13,Period Covered:,0.9997,False
+14,MMDDIYYYY,0.5192,False
+15,John Smith,0.9306,False
+16,Opening Balance:,0.7965,False
+17,"175,800.00",0.7313,False
+18,2450 Courage St; STE 108,0.8611,False
+19,Total Credit Amount:,0.814,False
+20,"510,000.00",0.6521,False
+21,Brownsville; TX 78521,0.715,False
+22,Debit Amount;,0.7772,False
+23,"94,000.00",0.4412,False
+24,Closing Balance:,0.946,False
+25,"591,800.00",0.5146,False
+26,<Branch Name>,0.9562,False
+27,Account Type:,0.9997,False
+28,Current Account,1.0,False
+29,Number of Transactions:,0.9523,False
+30,Transactions,1.0,False
+31,Date,1.0,False
+32,Description,0.9999,False
+33,Credit,0.8009,False
+34,Debit,0.9998,False
+35,Balance,1.0,False
+36,MMIDDIYYYY,0.4093,False
+37,Payment,1.0,False
+38,Credit Card,0.7905,False
+39,"5,400.00",0.4757,False
+40,170.400.00,0.694,False
+41,MMDDIYYYY,0.9615,False
+42,Payment,1.0,False
+43,Insutance,0.4752,False
+44,"3,000.00",0.4042,False
+45,"167,400.00",0.8784,False
+46,MMDDIYYYY,0.5703,False
+47,Account Transfer,0.7969,False
+48,"500,0OO.00",0.2133,True
+49,"667, 400.00",0.4344,False
+50,MMIDDIYYYY,0.785,False
+51,Cheque Deposit,0.9856,False
+52,"10,000.00",0.8367,False
+53,"677,400.00",0.9497,False
+54,MMIDDIYYYY,0.5305,False
+55,Payment,1.0,False
+56,Electricity,1.0,False
+57,500.00,0.6869,False
+58,"675,900.00",0.9904,False
+59,MMDDIYYYY,0.8511,False
+60,Payment,1.0,False
+61,Water Utility,0.9993,False
+62,600.00,0.9625,False
+63,"675,300.00",0.9934,False
+64,MMDDIYYYY,0.8694,False
+65,Payment,1.0,False
+66,Car Loan,0.9811,False
+67,500.00,0.593,False
+68,"671,800.00",0.9287,False
+69,MMIDDIYYYY,0.4233,False
+70,Account Transfer Out,0.9056,False
+71,"80,000,00",0.4636,False
+72,"591,800.00",0.5672,False
+73,End of Transactions,0.8059,False
+74,Page,0.6189,False
+75,Total,0.9575,False

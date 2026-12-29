@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Node / React frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# User-uploaded financial documents, staged files & ledger backups (keep private)
+data/processed/ledger/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment to keep repo lightweight (can be re-downloaded/regenerated)
+# models/easyocr/
+# data/raw/
+# notebooks_backup/

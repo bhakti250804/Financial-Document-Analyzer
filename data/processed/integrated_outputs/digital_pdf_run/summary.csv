@@ -1,0 +1,2 @@
+source_file,total_transactions,total_income,total_expenses,net_savings,highest_expense_category,unusual_transaction_count
+sample_digital_statement.pdf,4,55000.0,2520.0,52480.0,Utilities,0

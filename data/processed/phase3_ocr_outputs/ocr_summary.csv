@@ -1,0 +1,4 @@
+sample,image_shape,total_detections,avg_confidence,low_conf_count
+1.jpg,"(1024, 768, 3)",118,0.3768,72
+10.jpg,"(1035, 800, 3)",75,0.7992,1
+11.jpg,"(1650, 1275, 3)",208,0.823,2

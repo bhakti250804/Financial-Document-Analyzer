@@ -1,0 +1,5 @@
+date,description,merchant,debit_amount,credit_amount,balance_amount,transaction_type,is_valid
+01/03/2026,UPI/SWIGGY/FOOD ORDER,Swiggy,450.0,0.0,24550.0,debit,True
+02/03/2026,UPI/UBER INDIA/RIDE,Uber India,220.0,0.0,24330.0,debit,True
+05/03/2026,NEFT/SALARY CREDIT,Salary Credit,0.0,55000.0,79330.0,credit,True
+08/03/2026,UPI/BESCOM/ELECTRICITY BILL,Bescom,1850.0,0.0,77480.0,debit,True

@@ -1,0 +1,505 @@
+description,category,source
+THE INDIAN HOTELS CO LTD,Food,bank_dataset
+VENKATA MALLIKARJUNA RAO,Shopping,bank_dataset
+PAYU PAYMENTS PRIVATE LIM,Shopping,bank_dataset
+FUTURE RETAIL LIMITED,Shopping,bank_dataset
+NAAPTOL ONLINE SHOPPING P,Shopping,bank_dataset
+LOCALCUBE COMMERCE PRIVAT,Shopping,bank_dataset
+MYWANNADO SHOPPING PRIVAT,Shopping,bank_dataset
+NAAPTOL ONLINE SHOPING PV,Shopping,bank_dataset
+AXEL RETAIL PRIVATE LIMIT,Shopping,bank_dataset
+SMARTSERV INFOSERVICES PR,Shopping,bank_dataset
+FUTURE RETAIL LIMITED (OW,Shopping,bank_dataset
+NEFT/000028095280/PAYU PA,Shopping,bank_dataset
+SHOPPERS STOP LIMITED,Shopping,bank_dataset
+NEFT/000052843486/PAYU PA,Shopping,bank_dataset
+NEFT/000056605899/PAYU PA,Shopping,bank_dataset
+NEFT/000057189198/PAYU PA,Shopping,bank_dataset
+NEFT/000059512748/PAYU PA,Shopping,bank_dataset
+NEFT/000059642755/PAYU PA,Shopping,bank_dataset
+NEFT/000059760907/PAYU PA,Shopping,bank_dataset
+NEFT/000059883332/PAYU PA,Shopping,bank_dataset
+NEFT/000060244131/PAYU PA,Shopping,bank_dataset
+NEFT/000060364082/PAYU PA,Shopping,bank_dataset
+NEFT/000060490157/PAYU PA,Shopping,bank_dataset
+NEFT/000060626609/PAYU PA,Shopping,bank_dataset
+NEFT/000060637159/PAYU PA,Shopping,bank_dataset
+NEFT/000061069402/PAYU PA,Shopping,bank_dataset
+NEFT/000061155382/PAYU PA,Shopping,bank_dataset
+NEFT/000061209620/PAYU PA,Shopping,bank_dataset
+NEFT/000061670450/PAYU PA,Shopping,bank_dataset
+NEFT/000061938412/PAYU PA,Shopping,bank_dataset
+NEFT/000062072621/PAYU PA,Shopping,bank_dataset
+FUTURE RETAIL LIMITED OW,Shopping,bank_dataset
+NEFT/000063444069/PAYU PA,Shopping,bank_dataset
+NEFT/000063564564/PAYU PA,Shopping,bank_dataset
+NEFT/000063693777/PAYU PA,Shopping,bank_dataset
+NEFT/000064079607/PAYU PA,Shopping,bank_dataset
+NEFT/000064309704/PAYU PA,Shopping,bank_dataset
+NEFT/000065270551/PAYU PA,Shopping,bank_dataset
+NEFT/000066858506/PAYU PA,Shopping,bank_dataset
+NEFT/000066991042/PAYU PA,Shopping,bank_dataset
+NEFT/000067311769/PAYU PA,Shopping,bank_dataset
+NEFT/000067552438/PAYU PA,Shopping,bank_dataset
+NEFT/000068080828/PAYU PA,Shopping,bank_dataset
+NEFT/000068290063/PAYU PA,Shopping,bank_dataset
+NEFT/000069177816/PAYU PA,Shopping,bank_dataset
+ETRAVELVALUE  INDIA P LTD,Transport,bank_dataset
+ETRAVELVALUE  INDIA P LT,Transport,bank_dataset
+ETRAVEL VALUE  INDIA P LT,Transport,bank_dataset
+ETRAVELVALUE INDIA PVT LT,Transport,bank_dataset
+DSB MUTI CSH Indfor METRO030,Transport,bank_dataset
+IRCTC CORPORATE OFFICE AC,Transport,bank_dataset
+IRCTC LTD,Transport,bank_dataset
+IRCTC LIMITED,Transport,bank_dataset
+INDIAIDEAS COM IRCTC CORP,Transport,bank_dataset
+METRO INFRASYS PRIVATE LI,Transport,bank_dataset
+SHARDA PETROLEUM SERVICE,Transport,bank_dataset
+SHREE MAHADEV AUTODIESELS,Transport,bank_dataset
+NEFT/000028094933/IRCTC C,Transport,bank_dataset
+NEFT/000028095371/METRO I,Transport,bank_dataset
+NEFT/000040875666/IRCTC C,Transport,bank_dataset
+NEFT/000059643122/METRO I,Transport,bank_dataset
+NEFT/000059883822/METRO I,Transport,bank_dataset
+NEFT/000062991734/METRO I,Transport,bank_dataset
+NEFT/000068080983/METRO I,Transport,bank_dataset
+AN ELEGANT HOSPITALITY,Healthcare,bank_dataset
+GOLD LABEL INVESTMENTS(PT,Healthcare,bank_dataset
+GOLD LABEL INVESTMENTS (P,Healthcare,bank_dataset
+MAX BUPA HEALTH INSURANCE,Healthcare,bank_dataset
+CALLHEALTH ONLINE SERVICE,Healthcare,bank_dataset
+CLEARCAR RENTAL PRIVATE L,Rent,bank_dataset
+AIRTEL RELATIONSHIP 11520,Utilities,bank_dataset
+AIRTEL RELATIONSHIP 11614,Utilities,bank_dataset
+AIRTEL RELATIONSHIP 11551,Utilities,bank_dataset
+AIRTEL RELATIONSHIP 10951,Utilities,bank_dataset
+VODAFONE MOBILE SERVICES,Utilities,bank_dataset
+AIRTEL RELATIONSHIP 12539,Utilities,bank_dataset
+BHARTI AIRTEL LLDLN COLL,Utilities,bank_dataset
+AIRTEL RELATIONSHIP NO 12,Utilities,bank_dataset
+VODAFONE NO 1247161300,Utilities,bank_dataset
+AIRTEL RELATIONSHIO NO 12,Utilities,bank_dataset
+AIRTEL RELATIONSHIO NO 11,Utilities,bank_dataset
+AIRTEL RELATIONSHIO NO 10,Utilities,bank_dataset
+BHARTI AIRTEL LLOCAL BNKG,Utilities,bank_dataset
+Bharti Airtel Ltd,Utilities,bank_dataset
+.BHARTI AIRTEL LLOCAL BNK,Utilities,bank_dataset
+VODAFONE,Utilities,bank_dataset
+VODAFONE NO 1247161100,Utilities,bank_dataset
+VODAFONE NO. 1247161500,Utilities,bank_dataset
+VODAFONE NO 1207151000,Utilities,bank_dataset
+BHARTI AIRTEL LTD 1095173,Utilities,bank_dataset
+BHARTI AIRTEL LTD 1161438,Utilities,bank_dataset
+BHARTI AIRTEL LTD 1152033,Utilities,bank_dataset
+BHARTI AIRTEL LTD 1155147,Utilities,bank_dataset
+BHARTI AIRTEL LTD 7006279,Utilities,bank_dataset
+BHARTI AIRTEL LTD 1155141,Utilities,bank_dataset
+VODAFONE 9899294256,Utilities,bank_dataset
+VODAFONE 9873002188,Utilities,bank_dataset
+BHARTI AIRTEL LTD,Utilities,bank_dataset
+BHARTI AIRTEL,Utilities,bank_dataset
+BHARTI AIRTEL 12539330,Utilities,bank_dataset
+AIRTEL RELATIONSHIP,Utilities,bank_dataset
+AIRTEL RELA NO 7025359034,Utilities,bank_dataset
+VODAFONE 1207191000,Utilities,bank_dataset
+TELPOWER COMMUNICATION CO,Utilities,bank_dataset
+VODAFONE 1247,Utilities,bank_dataset
+VODAFONE 1247161500,Utilities,bank_dataset
+VODAFONE 1247161300,Utilities,bank_dataset
+AIRTEL RELATIONSHIP NO 11,Utilities,bank_dataset
+AIRTEL,Utilities,bank_dataset
+BHARTI AIRTEL LLOCBNKBILC,Utilities,bank_dataset
+TELEPOWER COMMUNICATION C,Utilities,bank_dataset
+TELEPOWER COMMUNICATIONS,Utilities,bank_dataset
+NEFT/000022288318/AIRTEL,Utilities,bank_dataset
+BSES RAJDHANI POWER LIMIT,Utilities,bank_dataset
+NORTH DELHI POWER LTD,Utilities,bank_dataset
+INDIAIDEAS COM LTD,Utilities,bank_dataset
+INDIAIDEAS.COM LTD,Utilities,bank_dataset
+INDIAIDEAS.COM LTD  Sundr,Utilities,bank_dataset
+BSES YAMUNA POWER LIMITED,Utilities,bank_dataset
+BILLPAY TATA POWER TATA P,Utilities,bank_dataset
+BILLPAY TATA POWER (TATA,Utilities,bank_dataset
+ANUBHA GAS AGENCY,Utilities,bank_dataset
+KANWAL GAS SERVICE,Utilities,bank_dataset
+BHAGALPUR ELECTRICITY DIS,Utilities,bank_dataset
+VAMOS ENTERTAINMENT P LTD,Entertainment,bank_dataset
+BIGTREE ENTERTAINMENT PRI,Entertainment,bank_dataset
+PVR LIMITED  Sundry Liabi,Entertainment,bank_dataset
+PVR LIMITED,Entertainment,bank_dataset
+MEHER ENTERTAINMENT PRIVA,Entertainment,bank_dataset
+MEHAR ENTERTAINMENT PRIVA,Entertainment,bank_dataset
+NEFT/000028094439/BIGTREE,Entertainment,bank_dataset
+NEFT/000040875056/BIGTREE,Entertainment,bank_dataset
+AEPS ACQ CR ADJ FEES 0611,Other,bank_dataset
+TRF TO  Varaad Chiney,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1104,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 3105,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1911,Other,bank_dataset
+TRF TO  Rikpro Mgmt cons,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1206,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1709,Other,bank_dataset
+AEPS Indiaforensic INCOME 170916,Other,bank_dataset
+AEPS ACQ CR829217854200/R,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0712,Other,bank_dataset
+REV AEPS BANK INCOME SHAR,Other,bank_dataset
+REV AEPS INC DT 28-10-201,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1901,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2408,Other,bank_dataset
+TRF TO  Varad Chiney,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1411,Other,bank_dataset
+AEPS PAY CR ADJIndiaforensic 270,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0305,Other,bank_dataset
+REV AEPS Indiaforensic GST 10041,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2008,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 3011,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2106,Other,bank_dataset
+REV AEPS INC DT 14-06-201,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 3103,Other,bank_dataset
+AEPS ACQUIRING ADJ FEES 2,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 3005,Other,bank_dataset
+TRF TO  Varaad Chinye,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2909,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1602,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2510,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2303,Other,bank_dataset
+AEPS ACQ GF ADJ FEES 0103,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1008,Other,bank_dataset
+AEPS ACQCR ADJ FEES 19101,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0606,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2509,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2211,Other,bank_dataset
+AEPS ACQ CB 719816668123/,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1207,Other,bank_dataset
+AEPS ACQ GF ADJ FEES 2602,Other,bank_dataset
+AEPS PAY Indiaforensic 0901,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1005,Other,bank_dataset
+TRF TO A/C NO 40900036249,Other,bank_dataset
+AEPS ACQ GF ADJ FEES 1503,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2704,Other,bank_dataset
+TRF TO  1196428  Indiaforensic S,Other,bank_dataset
+FUND TRF TO,Other,bank_dataset
+Indfor RIFAEPS NPCI DEP SET,Other,bank_dataset
+AEPS ACQUIRING ADJ FEES 1,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0801,Other,bank_dataset
+TRF TO,Other,bank_dataset
+REV AEPS ACQ INCOME SHARI,Other,bank_dataset
+AEPS Indiaforensic S TAX 170916,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1210,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2305,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2301,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0111,Other,bank_dataset
+TRF TO Maur Joshi,Other,bank_dataset
+AEPS ACQCR ADJ FEES 10091,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2610,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2708,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1907,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1610,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0407,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0501,Other,bank_dataset
+AEPS ACQUIRING ADJ FEES 3,Other,bank_dataset
+FUND TRF TO  Indiaforensic SERVI,Other,bank_dataset
+Indiaforensic RIF AEPS NPCI WDL,Other,bank_dataset
+AEPS ACQUIRING ADJ FEES 0,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2407,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2004,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0206,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0510,Other,bank_dataset
+TRF TO 409000362897,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 3107,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2611,Other,bank_dataset
+AEPS ACQCR ADJ FEES 13041,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1307,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 3108,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1904,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0301,Other,bank_dataset
+AEPS Indiaforensic INCOME 070217,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2609,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0507,Other,bank_dataset
+TRF TO  Mayur Joshi,Other,bank_dataset
+TRF TO  Indiaforensic ONLINE SER,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1704,Other,bank_dataset
+AEPS ACQ CB 719813573526/,Other,bank_dataset
+AEPS PAY Indiaforensic 2408,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0707,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1705,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0805,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2709,Other,bank_dataset
+Indfor RIF AEPS NPCI DEP SET,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0208,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1701,Other,bank_dataset
+REV AEPS Indiaforensic INCOME 24,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2109,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1510,Other,bank_dataset
+REV Indiaforensic AEPS NPCI WDL,Other,bank_dataset
+TRF TO  M Joshi,Other,bank_dataset
+FUND TRF TO  Indiaforensic ONLIN,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1611,Other,bank_dataset
+TRF TO Indiaforensic SERVICES IN,Other,bank_dataset
+AEPS Indiaforensic S TAX 070217,Other,bank_dataset
+REV AEPS GST INC DT 28101,Other,bank_dataset
+FDRL/NATIONAL ELECTRONIC F,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1010,Other,bank_dataset
+TRF TO  Myur Joshi,Other,bank_dataset
+REV Indfor AEPS NPCI WDL SET,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1107,Other,bank_dataset
+INTERNAL FUND TRANSFER IN Riskpro,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0808,Other,bank_dataset
+AEPS ACQ CR829111561309/R,Other,bank_dataset
+Indiaforensic AEPS NPCI WDL SET,Other,bank_dataset
+TRF TO  Reskpo Managemnt,Other,bank_dataset
+AEPS INCOME REV 010417-25,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1608,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2210,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1212,Other,bank_dataset
+FDRL/INTERNAL FUND TRANSFE,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2102,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0211,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0404,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0711,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0702,Other,bank_dataset
+AEPS ACQ CB 719911978310/,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1909,Other,bank_dataset
+Indfor-RIF AEPS NPCI DEP SET,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1808,Other,bank_dataset
+REV AEPS Indiaforensic S TAX 241,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1802,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2310,Other,bank_dataset
+AEPS ACQUIRING CR ADJ FEE,Other,bank_dataset
+Indfor RIF AEPS NPCI WDL SET,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2812,Other,bank_dataset
+AEPS ACQ CB 719213701589/,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2505,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2901,Other,bank_dataset
+AEPS ACQ CB 719911993787/,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1110,Other,bank_dataset
+TRF TO Rajendra Kumar,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2206,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 2108,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1209,Other,bank_dataset
+FUDN TRF TO  Indiaforensic SERVI,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 1211,Other,bank_dataset
+FUND TRF TO  Varad Chine,Other,bank_dataset
+AEPS ACQ CR ADJ FEES 0308,Other,bank_dataset
+UPI/SWIGGY/ORDER FOOD,Food,curated_indian_expenses
+UPI/ZOMATO/DINNER,Food,curated_indian_expenses
+POS/DOMINOS PIZZA,Food,curated_indian_expenses
+UPI/STARBUCKS COFFEE,Food,curated_indian_expenses
+UPI/CHAI POINT/SNACKS,Food,curated_indian_expenses
+POS/HALDIRAMS RESTAURANT,Food,curated_indian_expenses
+UPI/BLINKIT/GROCERIES,Food,curated_indian_expenses
+UPI/BIGBASKET/FOOD,Food,curated_indian_expenses
+POS/MCDONALDS INDIA,Food,curated_indian_expenses
+UPI/KFC/LUNCH,Food,curated_indian_expenses
+UPI/SUBWAY/FOOD,Food,curated_indian_expenses
+UPI/BARBEQUE NATION,Food,curated_indian_expenses
+UPI/UDUPI HOTEL/BREAKFAST,Food,curated_indian_expenses
+POS/CAFE COFFEE DAY,Food,curated_indian_expenses
+UPI/ZEPTO/GROCERY,Food,curated_indian_expenses
+UPI/DMART/GROCERIES,Food,curated_indian_expenses
+UPI/BAKEHOUSE/BAKERY,Food,curated_indian_expenses
+POS/PIZZA HUT,Food,curated_indian_expenses
+UPI/BIRYANI BLUES,Food,curated_indian_expenses
+UPI/FRESHMENU/LUNCH,Food,curated_indian_expenses
+UPI/SWIGGY INSTAMART,Food,curated_indian_expenses
+POS/SARAVANA BHAVAN,Food,curated_indian_expenses
+UPI/LOCAL SWEET SHOP,Food,curated_indian_expenses
+UPI/DAIRY MILK PARLOUR,Food,curated_indian_expenses
+UPI/TIFFIN SERVICE/MONTHLY,Food,curated_indian_expenses
+POS/BURGER KING,Food,curated_indian_expenses
+UPI/WOW MOMO,Food,curated_indian_expenses
+UPI/FAASOS/DINNER,Food,curated_indian_expenses
+UPI/OVEN STORY PIZZA,Food,curated_indian_expenses
+UPI/CHAayos/TEA,Food,curated_indian_expenses
+UPI/AMAZON PAY/SHOPPING,Shopping,curated_indian_expenses
+UPI/FLIPKART/ELECTRONICS,Shopping,curated_indian_expenses
+UPI/MYNTRA/CLOTHING,Shopping,curated_indian_expenses
+POS/RELIANCE TRENDS,Shopping,curated_indian_expenses
+POS/MAX FASHION,Shopping,curated_indian_expenses
+UPI/AJIO/APPAREL,Shopping,curated_indian_expenses
+UPI/NYKAA/COSMETICS,Shopping,curated_indian_expenses
+POS/DECATHLON SPORTS,Shopping,curated_indian_expenses
+POS/CROMA RETAIL,Shopping,curated_indian_expenses
+UPI/MEESHO/ORDER,Shopping,curated_indian_expenses
+POS/WESTSIDE STORE,Shopping,curated_indian_expenses
+POS/PANTALOONS,Shopping,curated_indian_expenses
+UPI/TATA CLIQ/SHOPPING,Shopping,curated_indian_expenses
+POS/IKEA INDIA,Shopping,curated_indian_expenses
+POS/LIFESTYLE STORES,Shopping,curated_indian_expenses
+UPI/FIRSTCRY/BABY,Shopping,curated_indian_expenses
+POS/BATA SHOE STORE,Shopping,curated_indian_expenses
+POS/SHOPPERS STOP,Shopping,curated_indian_expenses
+UPI/LENSKART/EYEWEAR,Shopping,curated_indian_expenses
+POS/TITAN WORLD,Shopping,curated_indian_expenses
+UPI/PEPPERFRY/FURNITURE,Shopping,curated_indian_expenses
+POS/DMART/HOUSEHOLD,Shopping,curated_indian_expenses
+UPI/AMAZON PRIME SHOP,Shopping,curated_indian_expenses
+POS/VIJAY SALES,Shopping,curated_indian_expenses
+UPI/ZUDIO/CLOTHES,Shopping,curated_indian_expenses
+POS/H&M INDIA,Shopping,curated_indian_expenses
+UPI/BOAT LIFESTYLE,Shopping,curated_indian_expenses
+POS/NIKE STORE,Shopping,curated_indian_expenses
+UPI/UBER INDIA/RIDE,Transport,curated_indian_expenses
+UPI/OLA CABS/TRIP,Transport,curated_indian_expenses
+UPI/RAPIDO/BIKE TAXI,Transport,curated_indian_expenses
+UPI/IRCTC/TRAIN TICKET,Transport,curated_indian_expenses
+UPI/DELHI METRO/CARD RECHARGE,Transport,curated_indian_expenses
+POS/INDIAN OIL PETROL PUMP,Transport,curated_indian_expenses
+POS/HPCL FUEL STATION,Transport,curated_indian_expenses
+POS/BPCL PETROL,Transport,curated_indian_expenses
+UPI/INDIGO AIRLINES/FLIGHT,Transport,curated_indian_expenses
+UPI/REDBUS/BUS TICKET,Transport,curated_indian_expenses
+UPI/FASTAG/TOLL,Transport,curated_indian_expenses
+UPI/MAKEMYTRIP/FLIGHT,Transport,curated_indian_expenses
+UPI/AUTO RICKSHAW/FARE,Transport,curated_indian_expenses
+POS/SHELL PETROL,Transport,curated_indian_expenses
+UPI/BMTC BUS PASS,Transport,curated_indian_expenses
+UPI/AIR INDIA/BOOKING,Transport,curated_indian_expenses
+UPI/SPICEJET/TICKET,Transport,curated_indian_expenses
+UPI/NAMMA YATRI/AUTO,Transport,curated_indian_expenses
+UPI/BLU SMART/CAB,Transport,curated_indian_expenses
+UPI/PARKING FEE/MALL,Transport,curated_indian_expenses
+UPI/VISTARA AIRLINES,Transport,curated_indian_expenses
+UPI/GOIBIBO/TRAVEL,Transport,curated_indian_expenses
+POS/EXPRESSWAY TOLL,Transport,curated_indian_expenses
+UPI/MUMBAI METRO/TICKET,Transport,curated_indian_expenses
+UPI/CAR SERVICING/GARAGE,Transport,curated_indian_expenses
+UPI/APOLLO PHARMACY,Healthcare,curated_indian_expenses
+UPI/MEDPLUS/MEDICINES,Healthcare,curated_indian_expenses
+UPI/1MG/PHARMACY,Healthcare,curated_indian_expenses
+UPI/PHARMEASY/ORDER,Healthcare,curated_indian_expenses
+POS/MAX HOSPITAL/CONSULTATION,Healthcare,curated_indian_expenses
+POS/FORTIS HEALTHCARE,Healthcare,curated_indian_expenses
+UPI/DR LAL PATHLABS/TEST,Healthcare,curated_indian_expenses
+UPI/THYROCARE/BLOOD TEST,Healthcare,curated_indian_expenses
+POS/MANIPAL HOSPITAL,Healthcare,curated_indian_expenses
+UPI/PRACTO/DOCTOR FEE,Healthcare,curated_indian_expenses
+UPI/DENTAL CLINIC/CHECKUP,Healthcare,curated_indian_expenses
+POS/CITY MEDICAL STORE,Healthcare,curated_indian_expenses
+UPI/NETMEDS/MEDICINE,Healthcare,curated_indian_expenses
+POS/AIIMS/OPD FEE,Healthcare,curated_indian_expenses
+UPI/EYE HOSPITAL/CHECKUP,Healthcare,curated_indian_expenses
+UPI/PHYSIOTHERAPY CLINIC,Healthcare,curated_indian_expenses
+POS/WELLNESS FOREVER PHARMACY,Healthcare,curated_indian_expenses
+UPI/DIAGNOSTIC CENTRE/XRAY,Healthcare,curated_indian_expenses
+POS/NARAYANA HEALTH,Healthcare,curated_indian_expenses
+UPI/HEALTH INSURANCE PREMIUM,Healthcare,curated_indian_expenses
+UPI/CULTFIT/HEALTH CHECK,Healthcare,curated_indian_expenses
+POS/LOCAL CHEMIST,Healthcare,curated_indian_expenses
+UPI/VACCINATION CLINIC,Healthcare,curated_indian_expenses
+POS/PEDIATRIC CLINIC,Healthcare,curated_indian_expenses
+UPI/CLINIC CONSULTATION,Healthcare,curated_indian_expenses
+NEFT/COLLEGE TUITION FEE,Education,curated_indian_expenses
+UPI/COURSERA/COURSE,Education,curated_indian_expenses
+UPI/UDEMY/ONLINE COURSE,Education,curated_indian_expenses
+UPI/UNACADEMY/SUBSCRIPTION,Education,curated_indian_expenses
+UPI/BYJUS/LEARNING,Education,curated_indian_expenses
+POS/BOOKSTORE/TEXTBOOKS,Education,curated_indian_expenses
+UPI/SCHOOL FEE/TERM 1,Education,curated_indian_expenses
+UPI/CDAC/EXAM FEE,Education,curated_indian_expenses
+UPI/NPTEL/CERTIFICATION,Education,curated_indian_expenses
+UPI/COACHING INSTITUTE/FEE,Education,curated_indian_expenses
+POS/CROSSWORD BOOKS,Education,curated_indian_expenses
+UPI/AWS TRAINING/EXAM,Education,curated_indian_expenses
+UPI/UNIVERSITY SEMESTER FEE,Education,curated_indian_expenses
+UPI/LIBRARY MEMBERSHIP,Education,curated_indian_expenses
+UPI/VEDANTU/CLASSES,Education,curated_indian_expenses
+UPI/PLURALSIGHT/LEARNING,Education,curated_indian_expenses
+UPI/STATIONERY/NOTEBOOKS,Education,curated_indian_expenses
+UPI/UPGRAD/PROGRAM FEE,Education,curated_indian_expenses
+UPI/SIMPLILEARN/COURSE,Education,curated_indian_expenses
+UPI/HOSTEL MESS/COLLEGE,Education,curated_indian_expenses
+UPI/TESTBOOK/PASS,Education,curated_indian_expenses
+UPI/ALLEN CAREER INSTITUTE,Education,curated_indian_expenses
+UPI/KINDLE EBOOK/STUDY,Education,curated_indian_expenses
+UPI/GATE EXAM/REGISTRATION,Education,curated_indian_expenses
+UPI/PHYSICS WALLAH/BATCH,Education,curated_indian_expenses
+IMPS/HOUSE RENT/LANDLORD,Rent,curated_indian_expenses
+UPI/FLAT RENT/MONTHLY,Rent,curated_indian_expenses
+NEFT/APARTMENT RENT,Rent,curated_indian_expenses
+UPI/PG ACCOMMODATION RENT,Rent,curated_indian_expenses
+UPI/ROOM RENT/HOSTEL,Rent,curated_indian_expenses
+IMPS/SOCIETY MAINTENANCE,Rent,curated_indian_expenses
+UPI/NOBROKER/RENT PAY,Rent,curated_indian_expenses
+UPI/CRED/RENT PAYMENT,Rent,curated_indian_expenses
+NEFT/OFFICE SPACE RENT,Rent,curated_indian_expenses
+UPI/RESIDENTIAL LEASE,Rent,curated_indian_expenses
+IMPS/MONTHLY RENT TRANSFER,Rent,curated_indian_expenses
+UPI/TENANT RENT/1BHK,Rent,curated_indian_expenses
+UPI/2BHK FLAT RENT,Rent,curated_indian_expenses
+NEFT/SECURITY DEPOSIT RENT,Rent,curated_indian_expenses
+UPI/CO-LIVING RENT,Rent,curated_indian_expenses
+IMPS/HOME RENT/MARCH,Rent,curated_indian_expenses
+UPI/FLAT MAINTENANCE CHARGE,Rent,curated_indian_expenses
+UPI/HOUSING RENT/OWNER,Rent,curated_indian_expenses
+NEFT/WAREHOUSE RENT,Rent,curated_indian_expenses
+UPI/RENTAL AGREEMENT/PAY,Rent,curated_indian_expenses
+UPI/MONTHLY PG RENT,Rent,curated_indian_expenses
+IMPS/APARTMENT LEASE,Rent,curated_indian_expenses
+UPI/HOUSE OWNER RENT,Rent,curated_indian_expenses
+UPI/RENT/JUNE,Rent,curated_indian_expenses
+UPI/BESCOM/ELECTRICITY BILL,Utilities,curated_indian_expenses
+UPI/TATA POWER/ELECTRIC BILL,Utilities,curated_indian_expenses
+UPI/MSEDCL/ELECTRICITY,Utilities,curated_indian_expenses
+UPI/AIRTEL POSTPAID/BILL,Utilities,curated_indian_expenses
+UPI/JIO FIBER/BROADBAND,Utilities,curated_indian_expenses
+UPI/ACT FIBERNET/INTERNET,Utilities,curated_indian_expenses
+UPI/INDANE GAS/CYLINDER,Utilities,curated_indian_expenses
+UPI/HP GAS/REFILL,Utilities,curated_indian_expenses
+UPI/MAHANAGAR GAS/BILL,Utilities,curated_indian_expenses
+UPI/WATER BOARD/WATER BILL,Utilities,curated_indian_expenses
+UPI/VI PREPAID/RECHARGE,Utilities,curated_indian_expenses
+UPI/DTH/TATA PLAY RECHARGE,Utilities,curated_indian_expenses
+UPI/BSNL/LANDLINE BILL,Utilities,curated_indian_expenses
+UPI/ADANI ELECTRICITY,Utilities,curated_indian_expenses
+UPI/BBPS/UTILITY BILL,Utilities,curated_indian_expenses
+UPI/GAS PIPELINE/MONTHLY,Utilities,curated_indian_expenses
+UPI/MOBILE RECHARGE/AIRTEL,Utilities,curated_indian_expenses
+UPI/WIFI BILL/EXCITEL,Utilities,curated_indian_expenses
+UPI/MUNICIPAL WATER TAX,Utilities,curated_indian_expenses
+UPI/ELECTRICITY METER/RECHARGE,Utilities,curated_indian_expenses
+UPI/BHARAT GAS/BOOKING,Utilities,curated_indian_expenses
+UPI/BROADBAND RENEWAL,Utilities,curated_indian_expenses
+UPI/PREPAID DTH/AIRTEL,Utilities,curated_indian_expenses
+UPI/POWER BILL PAYMENT,Utilities,curated_indian_expenses
+UPI/NETFLIX/SUBSCRIPTION,Entertainment,curated_indian_expenses
+UPI/AMAZON PRIME VIDEO,Entertainment,curated_indian_expenses
+UPI/DISNEY HOTSTAR/PLAN,Entertainment,curated_indian_expenses
+UPI/SPOTIFY/PREMIUM,Entertainment,curated_indian_expenses
+UPI/BOOKMYSHOW/MOVIE TICKETS,Entertainment,curated_indian_expenses
+POS/PVR CINEMAS,Entertainment,curated_indian_expenses
+POS/INOX MOVIES,Entertainment,curated_indian_expenses
+UPI/YOUTUBE PREMIUM,Entertainment,curated_indian_expenses
+UPI/SONYLIV/SUBSCRIPTION,Entertainment,curated_indian_expenses
+UPI/ZEE5/PLAN,Entertainment,curated_indian_expenses
+UPI/STEAM GAMES/PURCHASE,Entertainment,curated_indian_expenses
+UPI/PLAYSTATION STORE,Entertainment,curated_indian_expenses
+POS/IMAGICA THEME PARK,Entertainment,curated_indian_expenses
+UPI/CONCERT TICKET/ZOMALAND,Entertainment,curated_indian_expenses
+POS/BOWLING ALLEY/GAMING,Entertainment,curated_indian_expenses
+UPI/APPLE MUSIC/PLAN,Entertainment,curated_indian_expenses
+UPI/JIOCINEMA/PREMIUM,Entertainment,curated_indian_expenses
+POS/CINEPOLIS TICKETS,Entertainment,curated_indian_expenses
+UPI/GOOGLE PLAY/GAMES,Entertainment,curated_indian_expenses
+UPI/STANDUP COMEDY SHOW,Entertainment,curated_indian_expenses
+POS/FUN CITY/ARCADE,Entertainment,curated_indian_expenses
+UPI/MUBI/SUBSCRIPTION,Entertainment,curated_indian_expenses
+UPI/IPL MATCH TICKET,Entertainment,curated_indian_expenses
+UPI/AUDIBLE/MEMBERSHIP,Entertainment,curated_indian_expenses
+POS/WATER PARK/TICKET,Entertainment,curated_indian_expenses
+ATM CASH WITHDRAWAL,Other,curated_indian_expenses
+BANK CHARGES/SMS FEE,Other,curated_indian_expenses
+NEFT/SELF TRANSFER,Other,curated_indian_expenses
+IMPS/FRIEND TRANSFER,Other,curated_indian_expenses
+UPI/PERSONAL TRANSFER,Other,curated_indian_expenses
+ATM/DEBIT CARD ANNUAL FEE,Other,curated_indian_expenses
+CHARITY DONATION/NGO,Other,curated_indian_expenses
+UPI/GIFT TRANSFER,Other,curated_indian_expenses
+CHEQUE BOOK ISSUE CHARGE,Other,curated_indian_expenses
+IMPS/FAMILY SUPPORT,Other,curated_indian_expenses
+UPI/WALLET TOPUP,Other,curated_indian_expenses
+BANK/MIN BALANCE CHARGE,Other,curated_indian_expenses
+NEFT/MISC PAYMENT,Other,curated_indian_expenses
+UPI/TEMPLE DONATION,Other,curated_indian_expenses
+CASH DEPOSIT/SELF,Other,curated_indian_expenses
+RTGS/ACCOUNT TRANSFER,Other,curated_indian_expenses
